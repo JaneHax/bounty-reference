@@ -1,0 +1,40 @@
+# Per-target working data: may contain PII, tokens, or program-confidential info
+targets/
+findings/
+evidence/
+reports/
+loot/
+*.local.md
+
+# Captures and tool projects
+*.har
+*.pcap
+*.pcapng
+*.burp
+*.zap
+
+# Mobile builds under test
+*.apk
+*.aab
+*.ipa
+
+# Foundry / Hardhat output
+out/
+cache/
+broadcast/
+artifacts/
+node_modules/
+
+# Secrets and local settings
+.env
+.env.*
+*.pem
+*.key
+.claude/settings.local.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
