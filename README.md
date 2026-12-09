@@ -59,4 +59,4 @@ Keep target notes, evidence, drafts and credentials out of git. The `.gitignore`
 
 MIT, copyright (c) 2026 Jane. See `LICENSE`.
 
-The SuperElit workflow and batteries under `references/superelit/` are adapted from SuperElit (MIT, tomzsh and Dendy RO) and keep their original notice; see `references/superelit/LICENSE-superelit`.
+The SuperElit workflow and batteries under `references/superelit/`.
